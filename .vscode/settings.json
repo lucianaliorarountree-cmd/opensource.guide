@@ -1,0 +1,12 @@
+{
+    "terminal.integrated.accessibleViewPreserveCursorPosition": true,
+    "terminal.integrated.allowMnemonics": true,
+    "terminal.integrated.cursorBlinking": true,
+    "terminal.integrated.enableImages": true,
+    "terminal.integrated.fontLigatures.enabled": true,
+    "terminal.integrated.ignoreBracketedPasteMode": true,
+    "terminal.integrated.macOptionIsMeta": true,
+    "terminal.integrated.mouseWheelZoom": true,
+    "terminal.integrated.sendKeybindingsToShell": true,
+    "terminal.integrated.smoothScrolling": true
+}
